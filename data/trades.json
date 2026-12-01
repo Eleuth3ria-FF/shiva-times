@@ -1,6 +1,55 @@
 {
   "trades": [
     {
+      "date": "Nov 27, 2026",
+      "teams": [
+        "Montreal Weapon X",
+        "MTL New Empire"
+      ],
+      "sides": [
+        {
+          "team": "Montreal Weapon X",
+          "items": [
+            "Jakobi Meyers"
+          ]
+        },
+        {
+          "team": "MTL New Empire",
+          "items": [
+            "2027 Round 3 pick (via T-Bone Ray's)"
+          ]
+        }
+      ],
+      "note": "Montreal Weapon X gets Jakobi Meyers · MTL New Empire gets 2027 Round 3 pick (via T-Bone Ray's)"
+    },
+    {
+      "date": "Nov 25, 2026",
+      "teams": [
+        "Scuderia Malo",
+        "MAGRAUDERS "
+      ],
+      "sides": [
+        {
+          "team": "Scuderia Malo",
+          "items": [
+            "Jordyn Tyson",
+            "Alvin Kamara",
+            "2029 Round 2 pick",
+            "2029 Round 3 pick (via MAGRAUDERS )",
+            "2027 Round 1 pick (via SGB Nation ⚖️)"
+          ]
+        },
+        {
+          "team": "MAGRAUDERS ",
+          "items": [
+            "Puka Nacua",
+            "2028 Round 4 pick"
+          ]
+        }
+      ],
+      "note": "Scuderia Malo gets Jordyn Tyson, Alvin Kamara, 2029 Round 2 pick, 2029 Round 3 pick (via MAGRAUDERS ), 2027 Round 1 pick (via SGB Nation ⚖️) · MAGRAUDERS  gets Puka Nacua, 2028 Round 4 pick"
+    },
+    {
       "date": "Nov 17, 2026",
       "teams": [
         "MAGRAUDERS ",

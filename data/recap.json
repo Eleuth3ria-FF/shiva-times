@@ -2,6 +2,73 @@
   "season": "2026",
   "recaps": [
     {
+      "id": "recap-12",
+      "type": "recap",
+      "week": 12,
+      "date": "2026-12-01",
+      "kind": "explosion",
+      "headline": "177.36 Points: Mean Machine Played a Different Game",
+      "dek": "The widest margin of the week: Mean Machine over Scuderia Malo by 63.32.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Mean Machine scored 177.36, the highest total in the league, with Chuba Hubbard (42) leading the way. Scuderia Malo put up 114.04 in the loss. The league median was 112.02.",
+        "T-Bone Ray's beat The Gridiron Sheriffs, 110-84.98, despite getting 3.5 from Isaiah Likely. That is how good T-Bone Ray's looked. MAGRAUDERS scored 142.04, the third-highest total of the week, and still lost to Montreal Weapon X, because Jahmyr Gibbs carried Montreal Weapon X with 45.7 of the team's 147.96.",
+        "La Quiche beat Tebows before Hoes, 117.56-61.36, with Emari Demercado chipping in a spectacular 0 for the losing side. Starting Emari Demercado was a decision, and it was a bad one. SGB Nation ⚖️ won with a modest 82.14, the third-lowest score of the week, over Lavaltree's Piggy (64.66), with Anthony Richardson Sr. (16.92) doing the work. The standings do not check how you got there.",
+        "Blake Corum scored 27.5 to lead MTL New Empire over Les Pingouins 🐧, 116.82-100.36. Never in danger, never entertaining.",
+        "Player of the week: Jahmyr Gibbs, who put up 45.7 for Montreal Weapon X. MTL New Empire started Colston Loveland and received -1 in return. Refunds are not available. Tebows before Hoes brought up the rear with 61.36. A handful of random waiver pickups would have scored more.",
+        "The North Division has a new leader: Mean Machine (9-3), who passed Scuderia Malo. Longest winning streak: La Quiche, at 6 straight. Tebows before Hoes sank to 12 straight losses this week."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": [
+          {
+            "division": "North",
+            "team": "Mean Machine",
+            "prev": "Scuderia Malo"
+          }
+        ]
+      },
+      "results": [
+        {
+          "a": "The Gridiron Sheriffs",
+          "b": "T-Bone Ray's",
+          "aScore": 84.98,
+          "bScore": 110.0
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "MAGRAUDERS",
+          "aScore": 147.96,
+          "bScore": 142.04
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "La Quiche",
+          "aScore": 61.36,
+          "bScore": 117.56
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "Mean Machine",
+          "aScore": 114.04,
+          "bScore": 177.36
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "SGB Nation ⚖️",
+          "aScore": 64.66,
+          "bScore": 82.14
+        },
+        {
+          "a": "Les Pingouins 🐧",
+          "b": "MTL New Empire",
+          "aScore": 100.36,
+          "bScore": 116.82
+        }
+      ]
+    },
+    {
       "id": "recap-11",
       "type": "recap",
       "week": 11,
