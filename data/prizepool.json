@@ -2,7 +2,7 @@
   "managers": [
     {
       "name": "Xavier Bernet",
-      "total": 40.0,
+      "total": 60.0,
       "breakdown": [
         {
           "label": "W1",
@@ -19,12 +19,20 @@
         {
           "label": "W5",
           "amount": 10.0
+        },
+        {
+          "label": "W10",
+          "amount": 10.0
+        },
+        {
+          "label": "W11",
+          "amount": 10.0
         }
       ]
     },
     {
       "name": "Olivier Dutrisac",
-      "total": 30.0,
+      "total": 40.0,
       "breakdown": [
         {
           "label": "W4",
@@ -36,6 +44,10 @@
         },
         {
           "label": "W9",
+          "amount": 10.0
+        },
+        {
+          "label": "W12",
           "amount": 10.0
         }
       ]
@@ -101,5 +113,5 @@
       "breakdown": []
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

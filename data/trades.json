@@ -1,6 +1,53 @@
 {
   "trades": [
     {
+      "date": "Dec 01, 2026",
+      "teams": [
+        "Scuderia Malo",
+        "La Quiche"
+      ],
+      "sides": [
+        {
+          "team": "Scuderia Malo",
+          "items": [
+            "Shedeur Sanders",
+            "2029 Round 1 pick (via La Quiche)"
+          ]
+        },
+        {
+          "team": "La Quiche",
+          "items": [
+            "Javonte Williams"
+          ]
+        }
+      ],
+      "note": "Scuderia Malo gets Shedeur Sanders, 2029 Round 1 pick (via La Quiche) · La Quiche gets Javonte Williams"
+    },
+    {
+      "date": "Dec 01, 2026",
+      "teams": [
+        "SGB Nation ⚖️",
+        "La Quiche"
+      ],
+      "sides": [
+        {
+          "team": "SGB Nation ⚖️",
+          "items": [
+            "Alec Pierce",
+            "2029 Round 3 pick (via La Quiche)",
+            "2028 Round 2 pick (via MAGRAUDERS )"
+          ]
+        },
+        {
+          "team": "La Quiche",
+          "items": [
+            "Derrick Henry"
+          ]
+        }
+      ],
+      "note": "SGB Nation ⚖️ gets Alec Pierce, 2029 Round 3 pick (via La Quiche), 2028 Round 2 pick (via MAGRAUDERS ) · La Quiche gets Derrick Henry"
+    },
+    {
       "date": "Nov 27, 2026",
       "teams": [
         "Montreal Weapon X",
