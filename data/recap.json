@@ -2,6 +2,67 @@
   "season": "2026",
   "recaps": [
     {
+      "id": "recap-13",
+      "type": "recap",
+      "week": 13,
+      "date": "2026-12-08",
+      "kind": "blowout",
+      "headline": "Tebows before Hoes Steamrolled by Mean Machine, 126.78-56.7",
+      "dek": "The closest game was decided by 4.82: La Quiche over Scuderia Malo.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "It was never close. Jordan Love (26.76) led Mean Machine past Tebows before Hoes, 126.78 to 56.7, and the 70.08-point gap was the biggest anyone managed all week.",
+        "Brock Purdy carried Montreal Weapon X to a 138.42-90.34 demolition of The Gridiron Sheriffs, putting up 33.32 of the team's 138.42. The 48.08-point margin is the kind of thing that gets screenshotted. T-Bone Ray's got 25.5 from Zach Charbonnet and still fell short against MAGRAUDERS, 110.8 to 122.96. Losing by 12.16 stings in a way blowouts never do.",
+        "La Quiche won with a modest 69.74, the third-lowest score of the week, over Scuderia Malo (64.92), with Jared Goff (16.32) doing the work. The standings do not check how you got there. Justin Jefferson powered Lavaltree's Piggy to a 136.4-81.52 rout of Les Pingouins 🐧, with 34.4 of the team's 136.4. Nobody on the Les Pingouins 🐧 side wants to talk about it.",
+        "Cam Ward scored 28.1 to lead MTL New Empire over SGB Nation ⚖️, 125.66-106.14. Never in danger, never entertaining.",
+        "The best individual performance of the week belonged to Justin Jefferson: 34.4 points for Lavaltree's Piggy. Dud of the week: DJ Uiagalelei, who started for Tebows before Hoes and scored 0. Somebody pressed \"start\" on that. Montreal Weapon X led the league with 138.42. At the other end, Tebows before Hoes scored 56.7, the lowest total in the league. That is not a lineup, it is a cry for help.",
+        "A quiet week in the standings: no new division leaders, and nobody moved more than one spot. On a roll: La Quiche, 7 wins in a row and counting. Tebows before Hoes sank to 13 straight losses this week."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "Montreal Weapon X",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 138.42,
+          "bScore": 90.34
+        },
+        {
+          "a": "MAGRAUDERS",
+          "b": "T-Bone Ray's",
+          "aScore": 122.96,
+          "bScore": 110.8
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "La Quiche",
+          "aScore": 64.92,
+          "bScore": 69.74
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "Mean Machine",
+          "aScore": 56.7,
+          "bScore": 126.78
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "Les Pingouins 🐧",
+          "aScore": 136.4,
+          "bScore": 81.52
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "MTL New Empire",
+          "aScore": 106.14,
+          "bScore": 125.66
+        }
+      ]
+    },
+    {
       "id": "recap-12",
       "type": "recap",
       "week": 12,

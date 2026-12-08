@@ -1,37 +1,37 @@
 {
-  "week": 13,
-  "lockAt": "2026-12-04T01:00:00+00:00",
-  "syncedAt": "2026-12-08T04:12:45.493444+00:00",
+  "week": 14,
+  "lockAt": "2026-12-11T01:00:00+00:00",
+  "syncedAt": "2026-12-08T16:30:00.792776+00:00",
   "matchups": [
     {
-      "id": "Scuderia Malo__La Quiche",
+      "id": "Scuderia Malo__Tebows before Hoes",
       "teamA": "Scuderia Malo",
-      "teamB": "La Quiche"
+      "teamB": "Tebows before Hoes"
     },
     {
-      "id": "Tebows before Hoes__Mean Machine",
-      "teamA": "Tebows before Hoes",
-      "teamB": "Mean Machine"
-    },
-    {
-      "id": "Lavaltree's Piggy __Les Pingouins 🐧",
+      "id": "Lavaltree's Piggy __MTL New Empire",
       "teamA": "Lavaltree's Piggy ",
-      "teamB": "Les Pingouins 🐧"
+      "teamB": "MTL New Empire"
     },
     {
-      "id": "Montreal Weapon X__The Gridiron Sheriffs",
+      "id": "Montreal Weapon X__T-Bone Ray's",
       "teamA": "Montreal Weapon X",
-      "teamB": "The Gridiron Sheriffs"
-    },
-    {
-      "id": "MAGRAUDERS __T-Bone Ray's",
-      "teamA": "MAGRAUDERS ",
       "teamB": "T-Bone Ray's"
     },
     {
-      "id": "SGB Nation ⚖️__MTL New Empire",
+      "id": "MAGRAUDERS __The Gridiron Sheriffs",
+      "teamA": "MAGRAUDERS ",
+      "teamB": "The Gridiron Sheriffs"
+    },
+    {
+      "id": "SGB Nation ⚖️__Les Pingouins 🐧",
       "teamA": "SGB Nation ⚖️",
-      "teamB": "MTL New Empire"
+      "teamB": "Les Pingouins 🐧"
+    },
+    {
+      "id": "Mean Machine__La Quiche",
+      "teamA": "Mean Machine",
+      "teamB": "La Quiche"
     }
   ]
 }

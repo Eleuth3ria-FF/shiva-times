@@ -1,6 +1,78 @@
 {
   "trades": [
     {
+      "date": "Dec 08, 2026",
+      "teams": [
+        "MTL New Empire",
+        "La Quiche"
+      ],
+      "sides": [
+        {
+          "team": "MTL New Empire",
+          "items": [
+            "Michael Penix Jr.",
+            "2028 Round 2 pick (via Montreal Weapon X)"
+          ]
+        },
+        {
+          "team": "La Quiche",
+          "items": [
+            "Baker Mayfield"
+          ]
+        }
+      ],
+      "note": "MTL New Empire gets Michael Penix Jr., 2028 Round 2 pick (via Montreal Weapon X) · La Quiche gets Baker Mayfield"
+    },
+    {
+      "date": "Dec 02, 2026",
+      "teams": [
+        "Lavaltree's Piggy ",
+        "Montreal Weapon X"
+      ],
+      "sides": [
+        {
+          "team": "Lavaltree's Piggy ",
+          "items": [
+            "Dylan Sampson",
+            "Kaelon Black"
+          ]
+        },
+        {
+          "team": "Montreal Weapon X",
+          "items": [
+            "Zonovan Knight",
+            "Josh Downs",
+            "2029 Round 4 pick (via SGB Nation ⚖️)"
+          ]
+        }
+      ],
+      "note": "Lavaltree's Piggy  gets Dylan Sampson, Kaelon Black · Montreal Weapon X gets Zonovan Knight, Josh Downs, 2029 Round 4 pick (via SGB Nation ⚖️)"
+    },
+    {
+      "date": "Dec 02, 2026",
+      "teams": [
+        "Scuderia Malo",
+        "Montreal Weapon X"
+      ],
+      "sides": [
+        {
+          "team": "Scuderia Malo",
+          "items": [
+            "Chris Olave",
+            "Garrett Wilson",
+            "2029 Round 2 pick (via MTL New Empire)"
+          ]
+        },
+        {
+          "team": "Montreal Weapon X",
+          "items": [
+            "Amon-Ra St. Brown"
+          ]
+        }
+      ],
+      "note": "Scuderia Malo gets Chris Olave, Garrett Wilson, 2029 Round 2 pick (via MTL New Empire) · Montreal Weapon X gets Amon-Ra St. Brown"
+    },
+    {
       "date": "Dec 01, 2026",
       "teams": [
         "Scuderia Malo",
