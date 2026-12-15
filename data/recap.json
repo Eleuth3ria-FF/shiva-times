@@ -2,6 +2,73 @@
   "season": "2026",
   "recaps": [
     {
+      "id": "recap-14",
+      "type": "recap",
+      "week": 14,
+      "date": "2026-12-15",
+      "kind": "explosion",
+      "headline": "Mean Machine Went Nuclear for 166.54",
+      "dek": "The widest margin of the week: Scuderia Malo over Tebows before Hoes by 77.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Mean Machine scored 166.54, the highest total in the league, with Chuba Hubbard (38.5) leading the way. La Quiche put up 153.38 in the loss. The league median was 114.66.",
+        "Spencer Rattler powered MAGRAUDERS to a 112.72-107 win over The Gridiron Sheriffs, with 32.88 of the team's 112.72. It was closer than it should have been, and not because of Spencer Rattler. Isaiah Likely (16.1) kept T-Bone Ray's within sight of Montreal Weapon X, but 93.76 was never going to beat 109.2.",
+        "Jaxon Smith-Njigba powered Scuderia Malo to a 131.34-54.34 rout of Tebows before Hoes, with 38.6 of the team's 131.34. Nobody on the Tebows before Hoes side wants to talk about it. Josh Allen carried Lavaltree's Piggy to a 136.38-88.42 demolition of MTL New Empire, putting up 39.14 of the team's 136.38. The 47.96-point margin is the kind of thing that gets screenshotted.",
+        "Bryce Young carried Les Pingouins 🐧 past SGB Nation ⚖️, 134.94-116.6, accounting for 32.18 of the team's 134.94. SGB Nation ⚖️ had 116.6 and no answer.",
+        "Player of the week: Josh Allen, who put up 39.14 for Lavaltree's Piggy. MTL New Empire started Velus Jones Jr. and received -0.1 in return. Refunds are not available. At the other end, Tebows before Hoes scored 54.34, the lowest total in the league. That is not a lineup, it is a cry for help.",
+        "The South Division has a new leader: Lavaltree's Piggy (7-7), who passed SGB Nation ⚖️. Longest winning streak: Mean Machine, at 7 straight. Tebows before Hoes sank to 14 straight losses this week."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": [
+          {
+            "division": "South",
+            "team": "Lavaltree's Piggy",
+            "prev": "SGB Nation ⚖️"
+          }
+        ]
+      },
+      "results": [
+        {
+          "a": "MAGRAUDERS",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 112.72,
+          "bScore": 107.0
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "T-Bone Ray's",
+          "aScore": 109.2,
+          "bScore": 93.76
+        },
+        {
+          "a": "Mean Machine",
+          "b": "La Quiche",
+          "aScore": 166.54,
+          "bScore": 153.38
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "Tebows before Hoes",
+          "aScore": 131.34,
+          "bScore": 54.34
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "MTL New Empire",
+          "aScore": 136.38,
+          "bScore": 88.42
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "Les Pingouins 🐧",
+          "aScore": 116.6,
+          "bScore": 134.94
+        }
+      ]
+    },
+    {
       "id": "recap-13",
       "type": "recap",
       "week": 13,

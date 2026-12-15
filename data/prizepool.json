@@ -2,7 +2,7 @@
   "managers": [
     {
       "name": "Xavier Bernet",
-      "total": 60.0,
+      "total": 230.0,
       "breakdown": [
         {
           "label": "W1",
@@ -27,12 +27,32 @@
         {
           "label": "W11",
           "amount": 10.0
+        },
+        {
+          "label": "W13",
+          "amount": 10.0
+        },
+        {
+          "label": "PLA",
+          "amount": 40.0
+        },
+        {
+          "label": "DIV",
+          "amount": 20.0
+        },
+        {
+          "label": "REG",
+          "amount": 50.0
+        },
+        {
+          "label": "HS",
+          "amount": 50.0
         }
       ]
     },
     {
       "name": "Olivier Dutrisac",
-      "total": 40.0,
+      "total": 110.0,
       "breakdown": [
         {
           "label": "W4",
@@ -49,26 +69,70 @@
         {
           "label": "W12",
           "amount": 10.0
+        },
+        {
+          "label": "W14",
+          "amount": 10.0
+        },
+        {
+          "label": "PLA",
+          "amount": 40.0
+        },
+        {
+          "label": "DIV",
+          "amount": 20.0
+        }
+      ]
+    },
+    {
+      "name": "David Légaré",
+      "total": 60.0,
+      "breakdown": [
+        {
+          "label": "PLA",
+          "amount": 40.0
+        },
+        {
+          "label": "DIV",
+          "amount": 20.0
         }
       ]
     },
     {
       "name": "Sébastien Malo",
-      "total": 10.0,
+      "total": 50.0,
       "breakdown": [
         {
           "label": "W7",
           "amount": 10.0
+        },
+        {
+          "label": "PLA",
+          "amount": 40.0
         }
       ]
     },
     {
       "name": "Samuel Tassé",
-      "total": 10.0,
+      "total": 50.0,
       "breakdown": [
         {
           "label": "W8",
           "amount": 10.0
+        },
+        {
+          "label": "PLA",
+          "amount": 40.0
+        }
+      ]
+    },
+    {
+      "name": "Alexandre Raymond",
+      "total": 40.0,
+      "breakdown": [
+        {
+          "label": "PLA",
+          "amount": 40.0
         }
       ]
     },
@@ -98,20 +162,10 @@
       "breakdown": []
     },
     {
-      "name": "David Légaré",
-      "total": 0.0,
-      "breakdown": []
-    },
-    {
-      "name": "Alexandre Raymond",
-      "total": 0.0,
-      "breakdown": []
-    },
-    {
       "name": "Alexandre Doucet",
       "total": 0.0,
       "breakdown": []
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }
