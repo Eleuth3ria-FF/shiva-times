@@ -1,27 +1,6 @@
 {
-  "week": 15,
-  "lockAt": "2026-12-18T01:00:00+00:00",
-  "syncedAt": "2026-12-22T03:46:44.462315+00:00",
-  "matchups": [
-    {
-      "id": "Scuderia Malo__Lavaltree's Piggy ",
-      "teamA": "Scuderia Malo",
-      "teamB": "Lavaltree's Piggy "
-    },
-    {
-      "id": "Tebows before Hoes__MAGRAUDERS ",
-      "teamA": "Tebows before Hoes",
-      "teamB": "MAGRAUDERS "
-    },
-    {
-      "id": "Les Pingouins 🐧__MTL New Empire",
-      "teamA": "Les Pingouins 🐧",
-      "teamB": "MTL New Empire"
-    },
-    {
-      "id": "T-Bone Ray's__La Quiche",
-      "teamA": "T-Bone Ray's",
-      "teamB": "La Quiche"
-    }
-  ]
+  "week": 16,
+  "lockAt": "2026-12-25T01:00:00+00:00",
+  "syncedAt": "2026-12-22T11:18:06.684851+00:00",
+  "matchups": []
 }
