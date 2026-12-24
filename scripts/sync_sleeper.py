@@ -700,13 +700,16 @@ def compute_last_final_week(league, state):
         week = int(state.get("week") or 0)
     except (TypeError, ValueError):
         week = 0
+    if status in ("pre_draft", "drafting"):
+        return 0
     if status == "complete":
         return 18
-    if status == "in_season" and season_type == "regular":
+    if season_type in ("post", "off"):
+        return 18 if status == "in_season" else 0
+    if season_type == "regular":
         return max(week - 1, 0)
-    if status == "in_season" and season_type == "post":
-        return 18
-    return 0  # pre-draft / drafting / offseason
+    # Unknown or missing values (an API hiccup, a new status name): use the week number if we have one.
+    return max(week - 1, 0) if week else 0
 
 
 def load_local_json(name):
@@ -1258,7 +1261,16 @@ def sync_recaps(current_league_id, player_lookup=None):
     except (TypeError, ValueError):
         regular_weeks = 14
     upto = min(compute_last_final_week(league, state), regular_weeks)  # regular season only for now
+    print(f"Recaps: status={league.get('status')!r} season_type={state.get('season_type')!r} "
+          f"week={state.get('week')!r} regular_weeks={regular_weeks} -> writing recaps for weeks 1-{upto}")
+    previous = 0
+    try:
+        previous = len(load_local_json("recap.json").get("recaps") or [])
+    except Exception:
+        pass
     if upto < 1:
+        if previous:
+            raise RuntimeError("no completed weeks found, but recap.json already has stories")
         return {"season": season, "recaps": []}
     owner_map, _ = build_owner_map(current_league_id)
     games = collect_games(current_league_id, range(1, upto + 1), owner_map, player_lookup)
@@ -1274,6 +1286,10 @@ def sync_recaps(current_league_id, player_lookup=None):
         if r:
             recaps.append(r)
     recaps.sort(key=lambda r: -r["week"])
+    print(f"Recaps: built {len(recaps)} (previous file had {previous})")
+    if previous and len(recaps) < previous:
+        # Never let a bad or partial API response shrink the paper. safe_step keeps the old file.
+        raise RuntimeError(f"built {len(recaps)} recap(s) but the existing file has {previous}")
     return {"season": season, "recaps": recaps}
 
 
