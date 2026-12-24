@@ -1,4 +1,955 @@
 {
   "season": "2026",
-  "recaps": []
+  "recaps": [
+    {
+      "id": "recap-14",
+      "type": "recap",
+      "week": 14,
+      "date": "2026-12-15",
+      "kind": "explosion",
+      "headline": "Mean Machine Went Nuclear for 166.54",
+      "dek": "The widest margin of the week: Scuderia Malo over Tebows before Hoes by 77.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Mean Machine scored 166.54, the highest total in the league, with Chuba Hubbard (38.5) leading the way. La Quiche put up 153.38 in the loss. The league median was 114.66.",
+        "Spencer Rattler powered MAGRAUDERS to a 112.72-107 win over The Gridiron Sheriffs, with 32.88 of the team's 112.72. It was closer than it should have been, and not because of Spencer Rattler. Isaiah Likely (16.1) kept T-Bone Ray's within sight of Montreal Weapon X, but 93.76 was never going to beat 109.2.",
+        "Jaxon Smith-Njigba powered Scuderia Malo to a 131.34-54.34 rout of Tebows before Hoes, with 38.6 of the team's 131.34. Nobody on the Tebows before Hoes side wants to talk about it. Josh Allen carried Lavaltree's Piggy to a 136.38-88.42 demolition of MTL New Empire, putting up 39.14 of the team's 136.38. The 47.96-point margin is the kind of thing that gets screenshotted.",
+        "Bryce Young carried Les Pingouins 🐧 past SGB Nation ⚖️, 134.94-116.6, accounting for 32.18 of the team's 134.94. SGB Nation ⚖️ had 116.6 and no answer.",
+        "Player of the week: Josh Allen, who put up 39.14 for Lavaltree's Piggy. MTL New Empire started Velus Jones Jr. and received -0.1 in return. Refunds are not available. At the other end, Tebows before Hoes scored 54.34, the lowest total in the league. That is not a lineup, it is a cry for help.",
+        "The South Division has a new leader: Lavaltree's Piggy (7-7), who passed SGB Nation ⚖️. Longest winning streak: Mean Machine, at 7 straight. Tebows before Hoes sank to 14 straight losses this week."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": [
+          {
+            "division": "South",
+            "team": "Lavaltree's Piggy",
+            "prev": "SGB Nation ⚖️"
+          }
+        ]
+      },
+      "results": [
+        {
+          "a": "MAGRAUDERS",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 112.72,
+          "bScore": 107.0
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "T-Bone Ray's",
+          "aScore": 109.2,
+          "bScore": 93.76
+        },
+        {
+          "a": "Mean Machine",
+          "b": "La Quiche",
+          "aScore": 166.54,
+          "bScore": 153.38
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "Tebows before Hoes",
+          "aScore": 131.34,
+          "bScore": 54.34
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "MTL New Empire",
+          "aScore": 136.38,
+          "bScore": 88.42
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "Les Pingouins 🐧",
+          "aScore": 116.6,
+          "bScore": 134.94
+        }
+      ]
+    },
+    {
+      "id": "recap-13",
+      "type": "recap",
+      "week": 13,
+      "date": "2026-12-08",
+      "kind": "blowout",
+      "headline": "Tebows before Hoes Steamrolled by Mean Machine, 126.78-56.7",
+      "dek": "The closest game was decided by 4.82: La Quiche over Scuderia Malo.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "It was never close. Jordan Love (26.76) led Mean Machine past Tebows before Hoes, 126.78 to 56.7, and the 70.08-point gap was the biggest anyone managed all week.",
+        "Brock Purdy carried Montreal Weapon X to a 138.42-90.34 demolition of The Gridiron Sheriffs, putting up 33.32 of the team's 138.42. The 48.08-point margin is the kind of thing that gets screenshotted. T-Bone Ray's got 25.5 from Zach Charbonnet and still fell short against MAGRAUDERS, 110.8 to 122.96. Losing by 12.16 stings in a way blowouts never do.",
+        "La Quiche won with a modest 69.74, the third-lowest score of the week, over Scuderia Malo (64.92), with Jared Goff (16.32) doing the work. The standings do not check how you got there. Justin Jefferson powered Lavaltree's Piggy to a 136.4-81.52 rout of Les Pingouins 🐧, with 34.4 of the team's 136.4. Nobody on the Les Pingouins 🐧 side wants to talk about it.",
+        "Cam Ward scored 28.1 to lead MTL New Empire over SGB Nation ⚖️, 125.66-106.14. Never in danger, never entertaining.",
+        "The best individual performance of the week belonged to Justin Jefferson: 34.4 points for Lavaltree's Piggy. Dud of the week: DJ Uiagalelei, who started for Tebows before Hoes and scored 0. Somebody pressed \"start\" on that. Montreal Weapon X led the league with 138.42. At the other end, Tebows before Hoes scored 56.7, the lowest total in the league. That is not a lineup, it is a cry for help.",
+        "A quiet week in the standings: no new division leaders, and nobody moved more than one spot. On a roll: La Quiche, 7 wins in a row and counting. Tebows before Hoes sank to 13 straight losses this week."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "Montreal Weapon X",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 138.42,
+          "bScore": 90.34
+        },
+        {
+          "a": "MAGRAUDERS",
+          "b": "T-Bone Ray's",
+          "aScore": 122.96,
+          "bScore": 110.8
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "La Quiche",
+          "aScore": 64.92,
+          "bScore": 69.74
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "Mean Machine",
+          "aScore": 56.7,
+          "bScore": 126.78
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "Les Pingouins 🐧",
+          "aScore": 136.4,
+          "bScore": 81.52
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "MTL New Empire",
+          "aScore": 106.14,
+          "bScore": 125.66
+        }
+      ]
+    },
+    {
+      "id": "recap-12",
+      "type": "recap",
+      "week": 12,
+      "date": "2026-12-01",
+      "kind": "explosion",
+      "headline": "177.36 Points: Mean Machine Played a Different Game",
+      "dek": "The widest margin of the week: Mean Machine over Scuderia Malo by 63.32.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Mean Machine scored 177.36, the highest total in the league, with Chuba Hubbard (42) leading the way. Scuderia Malo put up 114.04 in the loss. The league median was 112.02.",
+        "T-Bone Ray's beat The Gridiron Sheriffs, 110-84.98, despite getting 3.5 from Isaiah Likely. That is how good T-Bone Ray's looked. MAGRAUDERS scored 142.04, the third-highest total of the week, and still lost to Montreal Weapon X, because Jahmyr Gibbs carried Montreal Weapon X with 45.7 of the team's 147.96.",
+        "La Quiche beat Tebows before Hoes, 117.56-61.36, with Emari Demercado chipping in a spectacular 0 for the losing side. Starting Emari Demercado was a decision, and it was a bad one. SGB Nation ⚖️ won with a modest 82.14, the third-lowest score of the week, over Lavaltree's Piggy (64.66), with Anthony Richardson Sr. (16.92) doing the work. The standings do not check how you got there.",
+        "Blake Corum scored 27.5 to lead MTL New Empire over Les Pingouins 🐧, 116.82-100.36. Never in danger, never entertaining.",
+        "Player of the week: Jahmyr Gibbs, who put up 45.7 for Montreal Weapon X. MTL New Empire started Colston Loveland and received -1 in return. Refunds are not available. Tebows before Hoes brought up the rear with 61.36. A handful of random waiver pickups would have scored more.",
+        "The North Division has a new leader: Mean Machine (9-3), who passed Scuderia Malo. Longest winning streak: La Quiche, at 6 straight. Tebows before Hoes sank to 12 straight losses this week."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": [
+          {
+            "division": "North",
+            "team": "Mean Machine",
+            "prev": "Scuderia Malo"
+          }
+        ]
+      },
+      "results": [
+        {
+          "a": "The Gridiron Sheriffs",
+          "b": "T-Bone Ray's",
+          "aScore": 84.98,
+          "bScore": 110.0
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "MAGRAUDERS",
+          "aScore": 147.96,
+          "bScore": 142.04
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "La Quiche",
+          "aScore": 61.36,
+          "bScore": 117.56
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "Mean Machine",
+          "aScore": 114.04,
+          "bScore": 177.36
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "SGB Nation ⚖️",
+          "aScore": 64.66,
+          "bScore": 82.14
+        },
+        {
+          "a": "Les Pingouins 🐧",
+          "b": "MTL New Empire",
+          "aScore": 100.36,
+          "bScore": 116.82
+        }
+      ]
+    },
+    {
+      "id": "recap-11",
+      "type": "recap",
+      "week": 11,
+      "date": "2026-11-24",
+      "kind": "explosion",
+      "headline": "176.86 Points: Montreal Weapon X Played a Different Game",
+      "dek": "The widest margin of the week: Montreal Weapon X over Les Pingouins 🐧 by 62.6.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Montreal Weapon X scored 176.86, the highest total in the league, with Jonah Coleman (32.9) leading the way. Les Pingouins 🐧 put up 114.26 in the loss. The league median was 99.35.",
+        "The Gridiron Sheriffs beat MTL New Empire, 124.14-95.76, despite getting 1.3 from Cade Otton. That is how good The Gridiron Sheriffs looked. SGB Nation ⚖️ beat Scuderia Malo, 97.94-71.28, despite getting 3.9 from Jaylen Warren. That is how good SGB Nation ⚖️ looked.",
+        "MAGRAUDERS won with a modest 90.92, the fourth-lowest score of the week, over Tebows before Hoes (53.68), with Geno Smith (22.44) doing the work. The standings do not check how you got there. Dak Prescott carried La Quiche to a 134.16-86.68 demolition of Lavaltree's Piggy, putting up 39.9 of the team's 134.16. The 47.48-point margin is the kind of thing that gets screenshotted.",
+        "CeeDee Lamb (24.7) kept T-Bone Ray's within sight of Mean Machine, but 100.76 was never going to beat 123.16.",
+        "Player of the week: Dak Prescott, who put up 39.9 for La Quiche. Tebows before Hoes started Andrei Iosivas and received 0 in return. Refunds are not available. Tebows before Hoes scored a league-worst 53.68. Thoughts, prayers, and a firm recommendation to check the roster before kickoff.",
+        "Montreal Weapon X took over first place overall at 9-2, knocking Scuderia Malo off the top. New leader of the South Division: SGB Nation ⚖️ (5-6), taking over from Lavaltree's Piggy. Longest winning streak: La Quiche, at 5 straight. Tebows before Hoes sank to 11 straight losses this week."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": {
+          "team": "Montreal Weapon X",
+          "prev": "Scuderia Malo"
+        },
+        "divisionLeaders": [
+          {
+            "division": "South",
+            "team": "SGB Nation ⚖️",
+            "prev": "Lavaltree's Piggy"
+          }
+        ]
+      },
+      "results": [
+        {
+          "a": "The Gridiron Sheriffs",
+          "b": "MTL New Empire",
+          "aScore": 124.14,
+          "bScore": 95.76
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "SGB Nation ⚖️",
+          "aScore": 71.28,
+          "bScore": 97.94
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "MAGRAUDERS",
+          "aScore": 53.68,
+          "bScore": 90.92
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "La Quiche",
+          "aScore": 86.68,
+          "bScore": 134.16
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "Les Pingouins 🐧",
+          "aScore": 176.86,
+          "bScore": 114.26
+        },
+        {
+          "a": "Mean Machine",
+          "b": "T-Bone Ray's",
+          "aScore": 123.16,
+          "bScore": 100.76
+        }
+      ]
+    },
+    {
+      "id": "recap-10",
+      "type": "recap",
+      "week": 10,
+      "date": "2026-11-17",
+      "kind": "explosion",
+      "headline": "Montreal Weapon X Went Nuclear for 207.18",
+      "dek": "The widest margin of the week: Montreal Weapon X over Tebows before Hoes by 150.76.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Montreal Weapon X scored 207.18, the highest total in the league, with Jahmyr Gibbs (40.7) leading the way. Tebows before Hoes put up 56.42 in the loss. The league median was 117.12. That is the best score of the season so far.",
+        "Lavaltree's Piggy beat The Gridiron Sheriffs, 142.16-107.66, despite getting 0.3 from Jalen Coker. That is how good Lavaltree's Piggy looked. SGB Nation ⚖️ scored 142.48, the third-highest total of the week, and still lost to T-Bone Ray's, because Christian McCaffrey carried T-Bone Ray's with 44.3 of the team's 144.96.",
+        "Dak Prescott powered La Quiche to a 131.34-81.38 rout of MAGRAUDERS, with 39.42 of the team's 131.34. Nobody on the MAGRAUDERS side wants to talk about it. Scuderia Malo beat Les Pingouins 🐧, 122.18-102.64, despite getting 2.4 from Devaughn Vele. That is how good Scuderia Malo looked.",
+        "Chuba Hubbard carried Mean Machine to a 112.06-98.5 win over MTL New Empire, scoring 31.7 of the team's 112.06. The 13.56-point margin made it uncomfortable for everyone involved.",
+        "The best individual performance of the week belonged to Christian McCaffrey: 44.3 points for T-Bone Ray's. Lavaltree's Piggy started Jalen Coker and received 0.3 in return. Refunds are not available. Tebows before Hoes brought up the rear with 56.42. A handful of random waiver pickups would have scored more.",
+        "New leader of the South Division: Lavaltree's Piggy (5-5), taking over from SGB Nation ⚖️. Scuderia Malo arrived at 5 consecutive wins this week, with no apparent plans to stop. Cold streak: Tebows before Hoes, 10 losses in a row and still falling."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": [
+          {
+            "division": "South",
+            "team": "Lavaltree's Piggy",
+            "prev": "SGB Nation ⚖️"
+          }
+        ]
+      },
+      "results": [
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 142.16,
+          "bScore": 107.66
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "T-Bone Ray's",
+          "aScore": 142.48,
+          "bScore": 144.96
+        },
+        {
+          "a": "MAGRAUDERS",
+          "b": "La Quiche",
+          "aScore": 81.38,
+          "bScore": 131.34
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "Montreal Weapon X",
+          "aScore": 56.42,
+          "bScore": 207.18
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "Les Pingouins 🐧",
+          "aScore": 122.18,
+          "bScore": 102.64
+        },
+        {
+          "a": "Mean Machine",
+          "b": "MTL New Empire",
+          "aScore": 112.06,
+          "bScore": 98.5
+        }
+      ]
+    },
+    {
+      "id": "recap-9",
+      "type": "recap",
+      "week": 9,
+      "date": "2026-11-10",
+      "kind": "blowout",
+      "headline": "Montreal Weapon X Over SGB Nation ⚖️ in a 56.74-Point Rout",
+      "dek": "Tebows before Hoes scored 63.1, the lowest total in the league.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "King Among Kings: Kenneth Walker III carried Montreal Weapon X to a 134.6-77.86 demolition of SGB Nation ⚖️, putting up 34.3 of the team's 134.6. The 56.74-point margin was the widest of the week, and SGB Nation ⚖️ should be embarrassed.",
+        "It was Rivalry Week, and the grudges were settled the only way this league knows how.",
+        "The Clipboard Classic: T-Bone Ray's beat Les Pingouins 🐧, 111.16-78.82, despite getting 2.9 from Mark Andrews. That is how good T-Bone Ray's looked. War in the North: MAGRAUDERS scored 122.18, the third-highest total of the week, and still lost to Mean Machine, because C.J. Stroud carried Mean Machine with 40.36 of the team's 148.12.",
+        "The Battle of Internal Affairs: Ja'Marr Chase (26.5) kept Lavaltree's Piggy within sight of Scuderia Malo, but 92.84 was never going to beat 120.26. The Civil War: MTL New Empire got 18.48 from Patrick Mahomes and still fell short against La Quiche, 97.94 to 109. Losing by 11.06 stings in a way blowouts never do.",
+        "9/11 — The Battle of the Twin Towers: Joe Burrow carried The Gridiron Sheriffs to a 107.24-63.1 demolition of Tebows before Hoes, putting up 32.54 of the team's 107.24. The 44.14-point margin is the kind of thing that gets screenshotted.",
+        "Player of the week: C.J. Stroud, who put up 40.36 for Mean Machine. The lineup decision of the week, for all the wrong reasons: Scuderia Malo started Mike Washington Jr., who scored -0.3. The week's top score belonged to Mean Machine: 148.12. Tebows before Hoes scored a league-worst 63.1. Thoughts, prayers, and a firm recommendation to check the roster before kickoff.",
+        "Nobody changed places in the standings this week, and no division changed hands. On a roll: The Gridiron Sheriffs, 5 wins in a row and counting. Cold streak: Tebows before Hoes, 9 losses in a row and still falling."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "Montreal Weapon X",
+          "b": "SGB Nation ⚖️",
+          "aScore": 134.6,
+          "bScore": 77.86
+        },
+        {
+          "a": "Les Pingouins 🐧",
+          "b": "T-Bone Ray's",
+          "aScore": 78.82,
+          "bScore": 111.16
+        },
+        {
+          "a": "MAGRAUDERS",
+          "b": "Mean Machine",
+          "aScore": 122.18,
+          "bScore": 148.12
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "Lavaltree's Piggy",
+          "aScore": 120.26,
+          "bScore": 92.84
+        },
+        {
+          "a": "MTL New Empire",
+          "b": "La Quiche",
+          "aScore": 97.94,
+          "bScore": 109.0
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 63.1,
+          "bScore": 107.24
+        }
+      ]
+    },
+    {
+      "id": "recap-8",
+      "type": "recap",
+      "week": 8,
+      "date": "2026-11-03",
+      "kind": "explosion",
+      "headline": "La Quiche Dropped 162.44 on the League",
+      "dek": "The widest margin of the week: Lavaltree's Piggy over Tebows before Hoes by 52.06.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "La Quiche scored 162.44, the highest total in the league, with Tee Higgins (32.5) leading the way. Les Pingouins 🐧 put up 111.74 in the loss. The league median was 112.23.",
+        "Josh Allen powered Lavaltree's Piggy to a 93.36-41.3 rout of Tebows before Hoes, with 28.56 of the team's 93.36. Nobody on the Tebows before Hoes side wants to talk about it. Kirk Cousins scored 31.18 to lead Scuderia Malo over MAGRAUDERS, 129.26-100.92. Never in danger, never entertaining.",
+        "Parker Washington gave Montreal Weapon X 3.1 points, and Montreal Weapon X lost to Mean Machine by 16.74, 115.42-132.16. The two facts are related. Starting Parker Washington took commitment. MTL New Empire won with a modest 84.58, the third-lowest score of the week, over T-Bone Ray's (82.58), with Braelon Allen (22.3) doing the work. The standings do not check how you got there.",
+        "Joe Burrow powered The Gridiron Sheriffs to a 122.54-112.72 win over SGB Nation ⚖️, with 44.48 of the team's 122.54. It was closer than it should have been, and not because of Joe Burrow.",
+        "Player of the week: Joe Burrow, who put up 44.48 for The Gridiron Sheriffs. Dud of the week: Cody White, who started for Tebows before Hoes and scored 0. Somebody pressed \"start\" on that. At the other end, Tebows before Hoes scored 41.3, the lowest total in the league. That is not a lineup, it is a cry for help.",
+        "Scuderia Malo took over first place overall at 7-1, knocking Montreal Weapon X off the top. La Quiche moved into the top six. SGB Nation ⚖️ dropped out of the top six. On a roll: The Gridiron Sheriffs, 4 wins in a row and counting. Tebows before Hoes sank to 8 straight losses this week."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": {
+          "team": "Scuderia Malo",
+          "prev": "Montreal Weapon X"
+        },
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "Tebows before Hoes",
+          "b": "Lavaltree's Piggy",
+          "aScore": 41.3,
+          "bScore": 93.36
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "MAGRAUDERS",
+          "aScore": 129.26,
+          "bScore": 100.92
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "Mean Machine",
+          "aScore": 115.42,
+          "bScore": 132.16
+        },
+        {
+          "a": "MTL New Empire",
+          "b": "T-Bone Ray's",
+          "aScore": 84.58,
+          "bScore": 82.58
+        },
+        {
+          "a": "Les Pingouins 🐧",
+          "b": "La Quiche",
+          "aScore": 111.74,
+          "bScore": 162.44
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 112.72,
+          "bScore": 122.54
+        }
+      ]
+    },
+    {
+      "id": "recap-7",
+      "type": "recap",
+      "week": 7,
+      "date": "2026-10-27",
+      "kind": "blowout",
+      "headline": "Tebows before Hoes Steamrolled by Les Pingouins 🐧, 111.2-34.4",
+      "dek": "Tebows before Hoes scored 34.4, the lowest total in the league.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Tebows before Hoes gave Dare Ogunbowale a starting spot and got 0 for it. Les Pingouins 🐧 won 111.2 to 34.4, and the 76.8-point gap was the widest of the week.",
+        "Joe Burrow carried The Gridiron Sheriffs past Mean Machine, 123.5-108.26, accounting for 32.88 of the team's 123.5. Mean Machine had 108.26 and no answer. Trey McBride (22.1) kept Montreal Weapon X within sight of Scuderia Malo, but 110.82 was never going to beat 149.88.",
+        "T-Bone Ray's won with a modest 100.8, the fourth-lowest score of the week, over Lavaltree's Piggy (88.32), with CeeDee Lamb (21.9) doing the work. The standings do not check how you got there. MAGRAUDERS got 23.5 from Bucky Irving and still fell short against MTL New Empire, 117.18 to 131.62. Losing by 14.44 stings in a way blowouts never do.",
+        "Dak Prescott (26.28) led La Quiche past SGB Nation ⚖️, 138.5 to 88.48. A 50.02-point margin is not a game; it is a police report.",
+        "The best individual performance of the week belonged to Joe Burrow: 32.88 points for The Gridiron Sheriffs. Dud of the week: Cade Otton, who started for The Gridiron Sheriffs and scored 0. Somebody pressed \"start\" on that. Scuderia Malo paced all scorers at 149.88. Tebows before Hoes scored a league-worst 34.4. Thoughts, prayers, and a firm recommendation to check the roster before kickoff. It is also the lowest score of the season so far.",
+        "Not many changes in the standings: only T-Bone Ray's moved more than one spot, climbing from 5th to 3rd. On a roll: T-Bone Ray's, 4 wins in a row and counting. Cold streak: Tebows before Hoes, 7 losses in a row and still falling."
+      ],
+      "standings": {
+        "moves": [
+          {
+            "team": "T-Bone Ray's",
+            "from": 5,
+            "to": 3
+          }
+        ],
+        "newLeader": null,
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "The Gridiron Sheriffs",
+          "b": "Mean Machine",
+          "aScore": 123.5,
+          "bScore": 108.26
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "Montreal Weapon X",
+          "aScore": 149.88,
+          "bScore": 110.82
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "T-Bone Ray's",
+          "aScore": 88.32,
+          "bScore": 100.8
+        },
+        {
+          "a": "MAGRAUDERS",
+          "b": "MTL New Empire",
+          "aScore": 117.18,
+          "bScore": 131.62
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "La Quiche",
+          "aScore": 88.48,
+          "bScore": 138.5
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "Les Pingouins 🐧",
+          "aScore": 34.4,
+          "bScore": 111.2
+        }
+      ]
+    },
+    {
+      "id": "recap-6",
+      "type": "recap",
+      "week": 6,
+      "date": "2026-10-20",
+      "kind": "explosion",
+      "headline": "Mean Machine Dropped 167.18 on the League",
+      "dek": "The widest margin of the week: T-Bone Ray's over Tebows before Hoes by 82.5.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Mean Machine scored 167.18, the highest total in the league, with Drake Maye (26.8) leading the way. SGB Nation ⚖️ put up 116.12 in the loss. The league median was 110.43.",
+        "Caleb Williams (17.5) kept MTL New Empire within sight of Scuderia Malo, but 87.78 was never going to beat 121.24. Tyler Shough scored 29.96 to lead MAGRAUDERS over Lavaltree's Piggy, 130.9-92.46. Never in danger, never entertaining.",
+        "The Gridiron Sheriffs won with a modest 83.82, the third-lowest score of the week, over Les Pingouins 🐧 (80), with Malik Nabers (22.5) doing the work. The standings do not check how you got there. Kenneth Walker III (26.9) was the difference as Montreal Weapon X escaped La Quiche, 111.34-109.52, by 1.82. Somewhere, a manager is auditing every lineup decision.",
+        "T-Bone Ray's beat Tebows before Hoes, 118.7-36.2, with Cody White chipping in a spectacular 0 for the losing side. Starting Cody White was a decision, and it was a bad one.",
+        "The best individual performance of the week belonged to Trevor Lawrence: 31.34 points for SGB Nation ⚖️. Lavaltree's Piggy started Cam Skattebo and received 0 in return. Refunds are not available. Tebows before Hoes scored a league-worst 36.2. Thoughts, prayers, and a firm recommendation to check the roster before kickoff. That is the lowest score of the season so far.",
+        "Lavaltree's Piggy dropped out of the top six. The Gridiron Sheriffs cracked the top six. Longest winning streak: Montreal Weapon X, at 6 straight. Tebows before Hoes sank to 6 straight losses this week."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "Scuderia Malo",
+          "b": "MTL New Empire",
+          "aScore": 121.24,
+          "bScore": 87.78
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "Mean Machine",
+          "aScore": 116.12,
+          "bScore": 167.18
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "MAGRAUDERS",
+          "aScore": 92.46,
+          "bScore": 130.9
+        },
+        {
+          "a": "The Gridiron Sheriffs",
+          "b": "Les Pingouins 🐧",
+          "aScore": 83.82,
+          "bScore": 80.0
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "La Quiche",
+          "aScore": 111.34,
+          "bScore": 109.52
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "T-Bone Ray's",
+          "aScore": 36.2,
+          "bScore": 118.7
+        }
+      ]
+    },
+    {
+      "id": "recap-5",
+      "type": "recap",
+      "week": 5,
+      "date": "2026-10-13",
+      "kind": "explosion",
+      "headline": "Montreal Weapon X Went Nuclear for 182.58",
+      "dek": "The widest margin of the week: Montreal Weapon X over MTL New Empire by 114.6.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Montreal Weapon X scored 182.58, the highest total in the league, with Jahmyr Gibbs (35.2) leading the way. MTL New Empire put up 67.98 in the loss. The league median was 116.65.",
+        "Christian Watson (29.3) led The Gridiron Sheriffs past La Quiche, 153.38 to 100.16. A 53.22-point margin is not a game; it is a police report. Jaylen Warren carried SGB Nation ⚖️ to a 151.34-48.32 demolition of Tebows before Hoes, putting up 33.8 of the team's 151.34. The 103.02-point margin is the kind of thing that gets screenshotted.",
+        "Les Pingouins 🐧 won with a modest 92.82, the fourth-lowest score of the week, over MAGRAUDERS (85.12), with Tyler Warren (17.9) doing the work. The standings do not check how you got there. Isaiah Likely (26.9) was the difference as T-Bone Ray's escaped Scuderia Malo, 134.76-133.14, by 1.62. Somewhere, a manager is auditing every lineup decision.",
+        "Drake Maye powered Mean Machine to a 148.7-99.68 rout of Lavaltree's Piggy, with 43.46 of the team's 148.7. Nobody on the Lavaltree's Piggy side wants to talk about it.",
+        "The best individual performance of the week belonged to Drake Maye: 43.46 points for Mean Machine. The lineup decision of the week, for all the wrong reasons: MAGRAUDERS started Tyler Shough, who scored -0.16. At the other end, Tebows before Hoes scored 48.32, the lowest total in the league. That is not a lineup, it is a cry for help.",
+        "La Quiche fell out of the top six. T-Bone Ray's moved into the top six. On a roll: Montreal Weapon X, 5 wins in a row and counting. Cold streak: Tebows before Hoes, 5 losses in a row and still falling."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "The Gridiron Sheriffs",
+          "b": "La Quiche",
+          "aScore": 153.38,
+          "bScore": 100.16
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "MTL New Empire",
+          "aScore": 182.58,
+          "bScore": 67.98
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "SGB Nation ⚖️",
+          "aScore": 48.32,
+          "bScore": 151.34
+        },
+        {
+          "a": "MAGRAUDERS",
+          "b": "Les Pingouins 🐧",
+          "aScore": 85.12,
+          "bScore": 92.82
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "T-Bone Ray's",
+          "aScore": 133.14,
+          "bScore": 134.76
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "Mean Machine",
+          "aScore": 99.68,
+          "bScore": 148.7
+        }
+      ]
+    },
+    {
+      "id": "recap-4",
+      "type": "recap",
+      "week": 4,
+      "date": "2026-10-06",
+      "kind": "explosion",
+      "headline": "Mean Machine Went Nuclear for 177.24",
+      "dek": "The widest margin of the week: Mean Machine over Les Pingouins 🐧 by 63.62.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Mean Machine scored 177.24, the highest total in the league, with Tetairoa McMillan (38.2) leading the way. Les Pingouins 🐧 put up 113.62 in the loss. The league median was 113.71.",
+        "La Quiche scored 133.98, the fourth-highest total of the week, and still lost to T-Bone Ray's, because CeeDee Lamb carried T-Bone Ray's with 32.8 of the team's 161.98. Montreal Weapon X beat Lavaltree's Piggy, 113.8-73, with Rashee Rice chipping in a spectacular 0 for the losing side. Starting Rashee Rice was a decision, and it was a bad one.",
+        "Alvin Kamara (20.3) kept MAGRAUDERS within sight of SGB Nation ⚖️, but 83.82 was never going to beat 122.3. The Gridiron Sheriffs got 24.72 from Joe Burrow and still lost to Scuderia Malo by 50.5, 110.86 to 161.36. One player cannot fix a lineup.",
+        "MTL New Empire won with a modest 93.02, the fourth-lowest score of the week, over Tebows before Hoes (79.64), with Patrick Mahomes (19) doing the work. The standings do not check how you got there.",
+        "The best individual performance of the week belonged to Tetairoa McMillan: 38.2 points for Mean Machine. Dud of the week: Ladd McConkey, who started for The Gridiron Sheriffs and scored 0. Somebody pressed \"start\" on that. At the other end, Lavaltree's Piggy scored 73, the lowest total in the league. That is not a lineup, it is a cry for help.",
+        "The South Division has a new leader: SGB Nation ⚖️ (3-1), who passed Lavaltree's Piggy. Biggest riser: Mean Machine, up from 9th to 6th. Biggest faller: MAGRAUDERS, down from 7th to 10th. Gravity is undefeated. The Gridiron Sheriffs fell out of the top six. Longest winning streak: Montreal Weapon X, at 4 straight. Tebows before Hoes sank to 4 straight losses this week."
+      ],
+      "standings": {
+        "moves": [
+          {
+            "team": "Mean Machine",
+            "from": 9,
+            "to": 6
+          },
+          {
+            "team": "MAGRAUDERS",
+            "from": 7,
+            "to": 10
+          }
+        ],
+        "newLeader": null,
+        "divisionLeaders": [
+          {
+            "division": "South",
+            "team": "SGB Nation ⚖️",
+            "prev": "Lavaltree's Piggy"
+          }
+        ]
+      },
+      "results": [
+        {
+          "a": "Les Pingouins 🐧",
+          "b": "Mean Machine",
+          "aScore": 113.62,
+          "bScore": 177.24
+        },
+        {
+          "a": "T-Bone Ray's",
+          "b": "La Quiche",
+          "aScore": 161.98,
+          "bScore": 133.98
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "Montreal Weapon X",
+          "aScore": 73.0,
+          "bScore": 113.8
+        },
+        {
+          "a": "MAGRAUDERS",
+          "b": "SGB Nation ⚖️",
+          "aScore": 83.82,
+          "bScore": 122.3
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 161.36,
+          "bScore": 110.86
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "MTL New Empire",
+          "aScore": 79.64,
+          "bScore": 93.02
+        }
+      ]
+    },
+    {
+      "id": "recap-3",
+      "type": "recap",
+      "week": 3,
+      "date": "2026-09-29",
+      "kind": "explosion",
+      "headline": "188.48 Points: Montreal Weapon X Played a Different Game",
+      "dek": "The widest margin of the week: Montreal Weapon X over T-Bone Ray's by 93.46.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Montreal Weapon X scored 188.48, the highest total in the league, with Jahmyr Gibbs (37.9) leading the way. T-Bone Ray's put up 95.02 in the loss. The league median was 102.94. That is the best score of the season so far.",
+        "The Gridiron Sheriffs lost to MAGRAUDERS by 12.08, 96.9 to 108.98, after getting 2.8 from Dalton Kincaid. Do the math. Bijan Robinson carried La Quiche to a 166.3-86.04 demolition of Mean Machine, putting up 34.3 of the team's 166.3. The 80.26-point margin is the kind of thing that gets screenshotted.",
+        "Scuderia Malo beat Tebows before Hoes, 133.52-85.42, with Chris Brooks chipping in a spectacular 0.9 for the losing side. Starting Chris Brooks was a decision, and it was a bad one. Jadarian Price gave MTL New Empire 0.7 points, and MTL New Empire lost to Lavaltree's Piggy by 18.72, 91.98-110.7. The two facts are related. Starting Jadarian Price took commitment.",
+        "Sam Darnold (31.66) led SGB Nation ⚖️ past Les Pingouins 🐧, 140.54 to 85.58. A 54.96-point margin is not a game; it is a police report.",
+        "The best individual performance of the week belonged to Jahmyr Gibbs: 37.9 points for Montreal Weapon X. Dud of the week: Jadarian Price, who started for MTL New Empire and scored 0.7. Somebody pressed \"start\" on that. At the other end, Tebows before Hoes scored 85.42, the lowest total in the league. That is not a lineup, it is a cry for help.",
+        "La Quiche made the week's biggest jump, from 9th to 5th. MAGRAUDERS also climbed, from 10th to 7th. Les Pingouins 🐧 took the week's biggest tumble, from 7th to 10th. Mean Machine slid from 6th to 9th as well. Longest winning streak: Montreal Weapon X, at 3 straight. Cold streak: Tebows before Hoes, 3 losses in a row and still falling."
+      ],
+      "standings": {
+        "moves": [
+          {
+            "team": "La Quiche",
+            "from": 9,
+            "to": 5
+          },
+          {
+            "team": "MAGRAUDERS",
+            "from": 10,
+            "to": 7
+          },
+          {
+            "team": "Les Pingouins 🐧",
+            "from": 7,
+            "to": 10
+          },
+          {
+            "team": "Mean Machine",
+            "from": 6,
+            "to": 9
+          }
+        ],
+        "newLeader": null,
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "MAGRAUDERS",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 108.98,
+          "bScore": 96.9
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "T-Bone Ray's",
+          "aScore": 188.48,
+          "bScore": 95.02
+        },
+        {
+          "a": "Mean Machine",
+          "b": "La Quiche",
+          "aScore": 86.04,
+          "bScore": 166.3
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "Tebows before Hoes",
+          "aScore": 133.52,
+          "bScore": 85.42
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "MTL New Empire",
+          "aScore": 110.7,
+          "bScore": 91.98
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "Les Pingouins 🐧",
+          "aScore": 140.54,
+          "bScore": 85.58
+        }
+      ]
+    },
+    {
+      "id": "recap-2",
+      "type": "recap",
+      "week": 2,
+      "date": "2026-09-22",
+      "kind": "explosion",
+      "headline": "Montreal Weapon X Dropped 169.76 on the League",
+      "dek": "The widest margin of the week: Mean Machine over Tebows before Hoes by 74.94.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Montreal Weapon X scored 169.76, the highest total in the league, with Matthew Stafford (30.98) leading the way. The Gridiron Sheriffs put up 95.94 in the loss. The league median was 116.29. It is also the best score of the season so far.",
+        "DJ Moore gave MAGRAUDERS -0.1 points, and MAGRAUDERS lost to T-Bone Ray's by 35.66, 85.18-120.84. The two facts are related. Starting DJ Moore took commitment. Jaxon Smith-Njigba (38) was the difference as Scuderia Malo escaped La Quiche, 123.5-122.14, by 1.36. Somewhere, a manager is auditing every lineup decision.",
+        "DeVonta Smith (22.7) did the damage for Mean Machine, 111.74 to 36.8, while Mike Gesicki (0) quietly sabotaged Tebows before Hoes from the inside. Josh Allen dragged Lavaltree's Piggy past Les Pingouins 🐧, 131.72-101.4, with 43.82 of the team's 131.72. The rest of the lineup came along for the ride.",
+        "Davante Adams powered SGB Nation ⚖️ to a 139.98-91.8 rout of MTL New Empire, with 35.5 of the team's 139.98. Nobody on the MTL New Empire side wants to talk about it.",
+        "The best individual performance of the week belonged to Josh Allen: 43.82 points for Lavaltree's Piggy. Dud of the week: DJ Moore, who started for MAGRAUDERS and scored -0.1. Somebody pressed \"start\" on that. Tebows before Hoes scored a league-worst 36.8. Thoughts, prayers, and a firm recommendation to check the roster before kickoff. That is the lowest score of the season so far.",
+        "Biggest riser: SGB Nation ⚖️, up from 8th to 4th. Mean Machine also climbed, from 9th to 6th. La Quiche took the week's biggest tumble, from 6th to 9th. Les Pingouins 🐧 slid from 4th to 7th as well."
+      ],
+      "standings": {
+        "moves": [
+          {
+            "team": "SGB Nation ⚖️",
+            "from": 8,
+            "to": 4
+          },
+          {
+            "team": "Mean Machine",
+            "from": 9,
+            "to": 6
+          },
+          {
+            "team": "La Quiche",
+            "from": 6,
+            "to": 9
+          },
+          {
+            "team": "Les Pingouins 🐧",
+            "from": 4,
+            "to": 7
+          }
+        ],
+        "newLeader": null,
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "Montreal Weapon X",
+          "b": "The Gridiron Sheriffs",
+          "aScore": 169.76,
+          "bScore": 95.94
+        },
+        {
+          "a": "MAGRAUDERS",
+          "b": "T-Bone Ray's",
+          "aScore": 85.18,
+          "bScore": 120.84
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "La Quiche",
+          "aScore": 123.5,
+          "bScore": 122.14
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "Mean Machine",
+          "aScore": 36.8,
+          "bScore": 111.74
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "Les Pingouins 🐧",
+          "aScore": 131.72,
+          "bScore": 101.4
+        },
+        {
+          "a": "SGB Nation ⚖️",
+          "b": "MTL New Empire",
+          "aScore": 139.98,
+          "bScore": 91.8
+        }
+      ]
+    },
+    {
+      "id": "recap-1",
+      "type": "recap",
+      "week": 1,
+      "date": "2026-09-15",
+      "kind": "explosion",
+      "headline": "167.1 Points: Montreal Weapon X Played a Different Game",
+      "dek": "The widest margin of the week: The Gridiron Sheriffs over T-Bone Ray's by 43.5.",
+      "byline": "The Shiva Times Staff",
+      "paragraphs": [
+        "Montreal Weapon X scored 167.1, the highest total in the league, with Kenneth Walker III (32.6) leading the way. MAGRAUDERS put up 137.88 in the loss. The league median was 120.34.",
+        "T-Bone Ray's got 19.66 from Jayden Daniels and still lost to The Gridiron Sheriffs by 43.5, 100.88 to 144.38. One player cannot fix a lineup. Bijan Robinson carried La Quiche past Tebows before Hoes, 93.44-80.3, with 27.3 of the team's 93.44. It was the third-lowest score of the week, which tells you what the rest of the lineup was doing.",
+        "Scuderia Malo edged Mean Machine, 118.5-114.18, with Amon-Ra St. Brown (23.7) making the difference. Margin: 4.32. Nerves: shredded. Josh Allen dragged Lavaltree's Piggy past SGB Nation ⚖️, 153.32-124.02, with 37.66 of the team's 153.32. The rest of the lineup came along for the ride.",
+        "Bryce Young carried Les Pingouins 🐧 past MTL New Empire, 122.18-91.6, accounting for 34.44 of the team's 122.18. MTL New Empire had 91.6 and no answer.",
+        "The best individual performance of the week belonged to Caleb Williams: 39.26 points for MTL New Empire. The lineup decision of the week, for all the wrong reasons: T-Bone Ray's started Kyler Murray, who scored -0.38. Tebows before Hoes scored a league-worst 80.3. Thoughts, prayers, and a firm recommendation to check the roster before kickoff.",
+        "Week 1 is in the books, which means every team is either undefeated or winless. Do not get attached to either."
+      ],
+      "standings": {
+        "moves": [],
+        "newLeader": null,
+        "divisionLeaders": []
+      },
+      "results": [
+        {
+          "a": "The Gridiron Sheriffs",
+          "b": "T-Bone Ray's",
+          "aScore": 144.38,
+          "bScore": 100.88
+        },
+        {
+          "a": "Montreal Weapon X",
+          "b": "MAGRAUDERS",
+          "aScore": 167.1,
+          "bScore": 137.88
+        },
+        {
+          "a": "Tebows before Hoes",
+          "b": "La Quiche",
+          "aScore": 80.3,
+          "bScore": 93.44
+        },
+        {
+          "a": "Scuderia Malo",
+          "b": "Mean Machine",
+          "aScore": 118.5,
+          "bScore": 114.18
+        },
+        {
+          "a": "Lavaltree's Piggy",
+          "b": "SGB Nation ⚖️",
+          "aScore": 153.32,
+          "bScore": 124.02
+        },
+        {
+          "a": "Les Pingouins 🐧",
+          "b": "MTL New Empire",
+          "aScore": 122.18,
+          "bScore": 91.6
+        }
+      ]
+    }
+  ]
 }
