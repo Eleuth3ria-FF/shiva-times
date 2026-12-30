@@ -1,6 +1,27 @@
 {
   "week": 17,
   "lockAt": "2027-01-01T01:00:00+00:00",
-  "syncedAt": "2026-12-30T03:24:53.281312+00:00",
-  "matchups": []
+  "syncedAt": "2026-12-30T11:43:50.643983+00:00",
+  "matchups": [
+    {
+      "id": "Tebows before Hoes__MTL New Empire",
+      "teamA": "Tebows before Hoes",
+      "teamB": "MTL New Empire"
+    },
+    {
+      "id": "Lavaltree's Piggy __Mean Machine",
+      "teamA": "Lavaltree's Piggy ",
+      "teamB": "Mean Machine"
+    },
+    {
+      "id": "Montreal Weapon X__La Quiche",
+      "teamA": "Montreal Weapon X",
+      "teamB": "La Quiche"
+    },
+    {
+      "id": "SGB Nation ⚖️__The Gridiron Sheriffs",
+      "teamA": "SGB Nation ⚖️",
+      "teamB": "The Gridiron Sheriffs"
+    }
+  ]
 }
